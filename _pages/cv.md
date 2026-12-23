@@ -27,6 +27,10 @@ Advisor: Dr. Nirupam Roy
 **Google DeepMind**, Cambridge, MA, USA &nbsp;·&nbsp; *Sep 2026 – present*
 Student Researcher — Sound team
 
+**Dolby Laboratories**, San Francisco &nbsp;·&nbsp; *Jun 2026 – Aug 2026*
+Ph.D. Research Intern — Supervisor: Avery Bruni
+- Learned generative priors for spatial acoustic fields, reconstructing dense sound fields from sparse microphone measurements with diffusion posterior sampling; accepted at ICLR 2027.
+
 **Dolby Laboratories**, San Francisco &nbsp;·&nbsp; *Jun 2025 – Aug 2025*
 Ph.D. Research Intern — Supervisor: Dr. Phil Brown
 - Modelling car-cabin acoustic frequency-response fields with implicit neural representations.
